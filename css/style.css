@@ -1,0 +1,201 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+/* Left Logo Panel */
+.logo {
+    border-radius: 30px;
+  width: 280px;
+  height: : 224vh;;
+  background: linear-gradient(180deg, #6a11cb 0%, #2575fc 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.logo img {
+  width: 140px;
+  margin-bottom: 20px;
+}
+
+.logo h2 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Navbar */
+header {
+    box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 280px;
+  width: calc(100% - 280px);
+  background: #fff;
+  border-bottom: 1px solid #e6e6e6;
+  padding: 15px 0;
+  z-index: 10;
+  border-radius: 200px;
+  border: 5px solid rgb(251, 245, 233);
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 40px;
+  margin-left: 200px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  color: #444;
+  font-weight: 500;
+  transition: 0.3s;
+  text-transform: unset;
+}
+
+nav ul li a:hover {
+  color: #2575fc;
+}
+
+/* Main Container */
+.container {
+  margin-left: 280px;
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+
+/* 3D Login Card */
+.log-in {
+  background: #fff;
+  padding: 50px;
+  width: 400px;
+  border-radius: 15px;
+  box-shadow: 
+    0 122px 15px rgba(188, 39, 39, 0.15),
+    0 215px 30px rgba(79, 89, 2, 0.1),
+    inset 0 1px 0 rgba(188, 239, 0, 0.4);
+  text-align: center;
+  animation: slideUp 0.8s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  perspective: 1000px;
+  border:4px dotted black;
+  border-radius: 200px;
+}
+
+.log-in:hover {
+  transform: rotateX(6deg) rotateY(-6deg) scale(1.02);
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.25),
+    0 10px 15px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255,255,255,0.4);
+}
+
+
+@keyframes slideUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Form Inputs */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+input[type="text"],
+input[type="password"] {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+  background: #fafafa;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #6a11cb;
+  background: #fff;
+}
+
+input::placeholder {
+  color: #888;
+}
+
+/* Checkbox Row */
+.checkbox-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: #555;
+}
+
+.checkbox-row a {
+  text-decoration: none;
+  color: #2575fc;
+  transition: 0.3s;
+}
+
+.checkbox-row a:hover {
+  text-decoration: underline;
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  border: none;
+  padding: 14px;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* Social Buttons */
+button img {
+  height: 20px;
+  vertical-align: middle;
+}
+
+/* Sign Up Link */
+form > a {
+  margin-top: 10px;
+  color: #2575fc;
+  font-size: 14px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+form > a:hover {
+  text-decoration: underline;
+}
